@@ -365,4 +365,3 @@ Desenvolvido por **Luiz Tiago Wilcke**
 
 ---
 
-**Desenvolvido com ❤️ usando Python, CustomTkinter, Scikit-learn e SQLite**
