@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+customtkinter
+statsmodels
+packaging
+pillow
